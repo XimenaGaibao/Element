@@ -11,7 +11,6 @@ Estado: proyecto académico. Las páginas anteriores se identificaron en el cód
 
 ## Tecnologías
 
-Parte	Tecnologías
-Frontend	React, Vite, JavaScript, Bootstrap, React Router, Axios
-Backend	Node.js, Express, CORS, dotenv
-Base de datos	Microsoft SQL Server, mediante mssql
+- **Frontend:**	React, Vite, JavaScript, Bootstrap, React Router, Axios
+- **Backend:**	Node.js, Express, CORS, dotenv
+- **Base de datos:** SQL,	Microsoft SQL Server, mediante mssql
